@@ -1,4 +1,4 @@
-<br>
+## Understanding PowerShell Output
 
 As HEG steps through and executes each test, it will provide output like below:
 
@@ -7,12 +7,9 @@ As HEG steps through and executes each test, it will provide output like below:
 ![GUIExplained](https://github.com/user-attachments/assets/c85e8d69-81f9-4e05-9168-e336d57df46a)
 
 
-
-Each of these 3 sections provide the main important pieces of information:
-
 <br>
 
-**Pink:** - < Mitre Tactic >: < Description of Tactic >
+**Pink:** - Mitre Tactic:  Description of Tactic
 
 **Yellow:** - [_First Line_] Timestamp - Description of Technique. [_Second Line_] Timestamp - Complete. (Without this final timestamp it can be difficult to know when a particular process finished executing)
 
